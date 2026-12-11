@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:21:34.319440+00:00",
+  "generated_at": "2026-12-11T01:26:36.977998+00:00",
   "rules": {
     "sigma_window_days": 60,
     "daily_sigma": 2.0,
@@ -16,15 +16,15 @@
   },
   "alerts": [
     {
-      "severity": "high",
+      "severity": "medium",
       "market": "CN",
-      "kind": "daily_move",
+      "kind": "weekly_move",
       "metric": "CN 2Y",
-      "value_bp": -2.5,
-      "sigma_bp": 0.78,
-      "sigma_multiple": 3.2,
+      "value_bp": -5.0,
+      "sigma_bp": 1.86,
+      "sigma_multiple": 2.7,
       "trigger": "sigma",
-      "message": "中国国债 2Y 单日下行 2.5bp（3.2σ），至 1.138%"
+      "message": "中国国债 2Y 一周累计下行 5.0bp（2.7σ）"
     }
   ]
 }
