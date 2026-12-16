@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:58:02.569404+00:00",
-  "updated_at": "2026-12-15T04:58:02.569404+00:00",
+  "generated_at": "2026-12-16T03:40:29.680350+00:00",
+  "updated_at": "2026-12-16T03:40:29.680350+00:00",
   "tenors": [
     "2Y",
     "5Y",
@@ -14,63 +14,63 @@
       "currency": "CNY",
       "source": "东方财富数据中心",
       "source_url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "tenors": {
         "2Y": {
-          "yield": 1.0995,
-          "as_of": "2026-12-14",
+          "yield": 1.0778,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -1.0,
-          "change_1w_bp": -6.4,
-          "change_1m_bp": -13.2,
-          "change_3m_bp": -14.4,
-          "change_1y_bp": -29.6,
-          "percentile_2y": 1.8,
-          "daily_sigma_bp": 0.81,
-          "weekly_sigma_bp": 2.08,
-          "last_gap_days": 3
+          "change_1d_bp": -2.2,
+          "change_1w_bp": -8.5,
+          "change_1m_bp": -15.4,
+          "change_3m_bp": -16.6,
+          "change_1y_bp": -32.1,
+          "percentile_2y": 1.4,
+          "daily_sigma_bp": 0.85,
+          "weekly_sigma_bp": 2.29,
+          "last_gap_days": 1
         },
         "5Y": {
-          "yield": 1.2421,
-          "as_of": "2026-12-14",
+          "yield": 1.238,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -2.2,
-          "change_1w_bp": -6.0,
-          "change_1m_bp": -8.9,
-          "change_3m_bp": -17.7,
-          "change_1y_bp": -38.6,
+          "change_1d_bp": -0.4,
+          "change_1w_bp": -5.9,
+          "change_1m_bp": -9.3,
+          "change_3m_bp": -17.9,
+          "change_1y_bp": -40.1,
           "percentile_2y": 0.2,
           "daily_sigma_bp": 0.96,
-          "weekly_sigma_bp": 1.88,
-          "last_gap_days": 3
+          "weekly_sigma_bp": 1.97,
+          "last_gap_days": 1
         },
         "10Y": {
-          "yield": 1.5077,
-          "as_of": "2026-12-14",
+          "yield": 1.501,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -1.0,
-          "change_1w_bp": -4.1,
-          "change_1m_bp": -10.5,
-          "change_3m_bp": -18.1,
-          "change_1y_bp": -33.2,
+          "change_1d_bp": -0.7,
+          "change_1w_bp": -4.5,
+          "change_1m_bp": -11.1,
+          "change_3m_bp": -18.6,
+          "change_1y_bp": -34.8,
           "percentile_2y": 0.2,
           "daily_sigma_bp": 0.99,
-          "weekly_sigma_bp": 1.97,
-          "last_gap_days": 3
+          "weekly_sigma_bp": 2.0,
+          "last_gap_days": 1
         },
         "30Y": {
-          "yield": 1.9538,
-          "as_of": "2026-12-14",
+          "yield": 1.938,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -2.2,
-          "change_1w_bp": -6.5,
-          "change_1m_bp": -10.6,
-          "change_3m_bp": -19.7,
-          "change_1y_bp": -29.5,
-          "percentile_2y": 25.8,
-          "daily_sigma_bp": 1.33,
-          "weekly_sigma_bp": 2.43,
-          "last_gap_days": 3
+          "change_1d_bp": -1.6,
+          "change_1w_bp": -8.3,
+          "change_1m_bp": -12.1,
+          "change_3m_bp": -20.2,
+          "change_1y_bp": -34.1,
+          "percentile_2y": 23.6,
+          "daily_sigma_bp": 1.34,
+          "weekly_sigma_bp": 2.59,
+          "last_gap_days": 1
         }
       },
       "history_curves": {
@@ -84,20 +84,16 @@
           }
         },
         "1y": {
-          "as_of": "2025-12-12",
+          "as_of": "2025-12-15",
           "tenors": {
-            "2Y": 1.3951,
-            "5Y": 1.6279,
-            "10Y": 1.8396,
-            "30Y": 2.2487
+            "2Y": 1.3986,
+            "5Y": 1.6391,
+            "10Y": 1.8488,
+            "30Y": 2.2792
           }
         }
       },
       "ten_year_history": [
-        [
-          "2024-11-11",
-          2.092
-        ],
         [
           "2024-11-12",
           2.0729
@@ -2173,22 +2169,26 @@
         [
           "2026-12-14",
           1.5077
+        ],
+        [
+          "2026-12-15",
+          1.501
         ]
       ],
       "term_structure": {
-        "spread_10y_2y_bp": 40.8,
-        "spread_30y_10y_bp": 44.6,
-        "spread_10y_5y_bp": 26.6,
+        "spread_10y_2y_bp": 42.3,
+        "spread_30y_10y_bp": 43.7,
+        "spread_10y_5y_bp": 26.3,
         "shape": "normal",
         "inverted": false
       },
       "temperature": {
-        "score": 24.7,
+        "score": 24.3,
         "level": "cold",
         "components": {
-          "level_percentile": 7.0,
-          "curve_slope": 46.9,
-          "momentum_1m": 39.5,
+          "level_percentile": 6.4,
+          "curve_slope": 47.4,
+          "momentum_1m": 38.9,
           "formula": "50% 收益率分位 + 20% 曲线斜率 + 30% 一个月动量"
         }
       },
@@ -2200,63 +2200,63 @@
       "currency": "USD",
       "source": "东方财富数据中心 / FRED 交叉校验",
       "source_url": "https://fred.stlouisfed.org/categories/115",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "tenors": {
         "2Y": {
-          "yield": 4.72,
-          "as_of": "2026-12-14",
+          "yield": 4.67,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -2.0,
-          "change_1w_bp": -7.0,
-          "change_1m_bp": -16.0,
-          "change_3m_bp": 7.0,
-          "change_1y_bp": 120.0,
-          "percentile_2y": 92.1,
-          "daily_sigma_bp": 6.27,
-          "weekly_sigma_bp": 13.87,
-          "last_gap_days": 3
+          "change_1d_bp": -5.0,
+          "change_1w_bp": -16.0,
+          "change_1m_bp": -21.0,
+          "change_3m_bp": 0.0,
+          "change_1y_bp": 116.0,
+          "percentile_2y": 90.9,
+          "daily_sigma_bp": 6.24,
+          "weekly_sigma_bp": 13.98,
+          "last_gap_days": 1
         },
         "5Y": {
-          "yield": 4.7,
-          "as_of": "2026-12-14",
+          "yield": 4.66,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -3.0,
-          "change_1w_bp": -14.0,
-          "change_1m_bp": -28.0,
-          "change_3m_bp": -10.0,
-          "change_1y_bp": 95.0,
-          "percentile_2y": 88.7,
-          "daily_sigma_bp": 6.44,
-          "weekly_sigma_bp": 14.68,
-          "last_gap_days": 3
+          "change_1d_bp": -4.0,
+          "change_1w_bp": -19.0,
+          "change_1m_bp": -32.0,
+          "change_3m_bp": -17.0,
+          "change_1y_bp": 93.0,
+          "percentile_2y": 87.7,
+          "daily_sigma_bp": 6.38,
+          "weekly_sigma_bp": 14.87,
+          "last_gap_days": 1
         },
         "10Y": {
-          "yield": 4.86,
-          "as_of": "2026-12-14",
+          "yield": 4.84,
+          "as_of": "2026-12-15",
           "stale": false,
           "change_1d_bp": -2.0,
-          "change_1w_bp": -15.0,
-          "change_1m_bp": -29.0,
-          "change_3m_bp": -11.0,
-          "change_1y_bp": 67.0,
-          "percentile_2y": 87.9,
-          "daily_sigma_bp": 5.96,
-          "weekly_sigma_bp": 14.2,
-          "last_gap_days": 3
+          "change_1w_bp": -17.0,
+          "change_1m_bp": -31.0,
+          "change_3m_bp": -16.0,
+          "change_1y_bp": 66.0,
+          "percentile_2y": 87.3,
+          "daily_sigma_bp": 5.9,
+          "weekly_sigma_bp": 14.36,
+          "last_gap_days": 1
         },
         "30Y": {
           "yield": 5.24,
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -2.0,
-          "change_1w_bp": -13.0,
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -14.0,
           "change_1m_bp": -23.0,
-          "change_3m_bp": -10.0,
-          "change_1y_bp": 39.0,
+          "change_3m_bp": -12.0,
+          "change_1y_bp": 40.0,
           "percentile_2y": 85.1,
-          "daily_sigma_bp": 5.05,
-          "weekly_sigma_bp": 12.93,
-          "last_gap_days": 3
+          "daily_sigma_bp": 5.0,
+          "weekly_sigma_bp": 13.01,
+          "last_gap_days": 1
         }
       },
       "history_curves": {
@@ -2270,20 +2270,16 @@
           }
         },
         "1y": {
-          "as_of": "2025-12-12",
+          "as_of": "2025-12-15",
           "tenors": {
-            "2Y": 3.52,
-            "5Y": 3.75,
-            "10Y": 4.19,
-            "30Y": 4.85
+            "2Y": 3.51,
+            "5Y": 3.73,
+            "10Y": 4.18,
+            "30Y": 4.84
           }
         }
       },
       "ten_year_history": [
-        [
-          "2024-11-13",
-          4.44
-        ],
         [
           "2024-11-14",
           4.43
@@ -4359,22 +4355,26 @@
         [
           "2026-12-14",
           4.86
+        ],
+        [
+          "2026-12-15",
+          4.84
         ]
       ],
       "term_structure": {
-        "spread_10y_2y_bp": 14.0,
-        "spread_30y_10y_bp": 38.0,
-        "spread_10y_5y_bp": 16.0,
+        "spread_10y_2y_bp": 17.0,
+        "spread_30y_10y_bp": 40.0,
+        "spread_10y_5y_bp": 18.0,
         "shape": "flat",
         "inverted": false
       },
       "temperature": {
-        "score": 58.1,
+        "score": 57.4,
         "level": "neutral",
         "components": {
-          "level_percentile": 88.5,
-          "curve_slope": 38.0,
-          "momentum_1m": 21.0,
+          "level_percentile": 87.8,
+          "curve_slope": 39.0,
+          "momentum_1m": 19.0,
           "formula": "50% 收益率分位 + 20% 曲线斜率 + 30% 一个月动量"
         }
       },
@@ -4386,63 +4386,63 @@
       "currency": "JPY",
       "source": "日本财务省 (MOF)",
       "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "tenors": {
         "2Y": {
-          "yield": 1.791,
-          "as_of": "2026-12-14",
+          "yield": 1.817,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -0.5,
-          "change_1w_bp": -6.7,
-          "change_1m_bp": -9.1,
-          "change_3m_bp": -5.0,
-          "change_1y_bp": 72.1,
-          "percentile_2y": 88.1,
-          "daily_sigma_bp": 3.01,
+          "change_1d_bp": 2.6,
+          "change_1w_bp": -2.0,
+          "change_1m_bp": -6.5,
+          "change_3m_bp": -4.4,
+          "change_1y_bp": 74.6,
+          "percentile_2y": 88.7,
+          "daily_sigma_bp": 3.02,
           "weekly_sigma_bp": 6.8,
-          "last_gap_days": 3
+          "last_gap_days": 1
         },
         "5Y": {
-          "yield": 2.025,
-          "as_of": "2026-12-14",
+          "yield": 2.055,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": 0.3,
-          "change_1w_bp": -14.2,
-          "change_1m_bp": -23.7,
-          "change_3m_bp": -27.7,
-          "change_1y_bp": 56.9,
-          "percentile_2y": 81.0,
-          "daily_sigma_bp": 3.92,
-          "weekly_sigma_bp": 9.29,
-          "last_gap_days": 3
+          "change_1d_bp": 3.0,
+          "change_1w_bp": -6.2,
+          "change_1m_bp": -20.7,
+          "change_3m_bp": -28.3,
+          "change_1y_bp": 60.3,
+          "percentile_2y": 82.7,
+          "daily_sigma_bp": 3.88,
+          "weekly_sigma_bp": 9.27,
+          "last_gap_days": 1
         },
         "10Y": {
-          "yield": 2.591,
-          "as_of": "2026-12-14",
+          "yield": 2.621,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": 0.5,
-          "change_1w_bp": -18.0,
-          "change_1m_bp": -30.8,
-          "change_3m_bp": -39.7,
-          "change_1y_bp": 63.5,
-          "percentile_2y": 72.2,
-          "daily_sigma_bp": 4.04,
-          "weekly_sigma_bp": 10.25,
-          "last_gap_days": 3
+          "change_1d_bp": 3.0,
+          "change_1w_bp": -9.9,
+          "change_1m_bp": -27.8,
+          "change_3m_bp": -40.7,
+          "change_1y_bp": 66.0,
+          "percentile_2y": 72.6,
+          "daily_sigma_bp": 3.95,
+          "weekly_sigma_bp": 10.22,
+          "last_gap_days": 1
         },
         "30Y": {
-          "yield": 3.883,
-          "as_of": "2026-12-14",
+          "yield": 3.879,
+          "as_of": "2026-12-15",
           "stale": false,
-          "change_1d_bp": -1.2,
-          "change_1w_bp": -13.6,
-          "change_1m_bp": -15.5,
-          "change_3m_bp": -15.7,
-          "change_1y_bp": 57.4,
-          "percentile_2y": 77.8,
-          "daily_sigma_bp": 3.32,
-          "weekly_sigma_bp": 8.1,
-          "last_gap_days": 3
+          "change_1d_bp": -0.4,
+          "change_1w_bp": -8.0,
+          "change_1m_bp": -15.9,
+          "change_3m_bp": -22.7,
+          "change_1y_bp": 55.9,
+          "percentile_2y": 77.4,
+          "daily_sigma_bp": 3.29,
+          "weekly_sigma_bp": 8.12,
+          "last_gap_days": 1
         }
       },
       "history_curves": {
@@ -4456,20 +4456,16 @@
           }
         },
         "1y": {
-          "as_of": "2025-12-12",
+          "as_of": "2025-12-15",
           "tenors": {
-            "2Y": 1.07,
-            "5Y": 1.456,
-            "10Y": 1.956,
-            "30Y": 3.309
+            "2Y": 1.071,
+            "5Y": 1.452,
+            "10Y": 1.961,
+            "30Y": 3.32
           }
         }
       },
       "ten_year_history": [
-        [
-          "2024-10-23",
-          0.983
-        ],
         [
           "2024-10-24",
           0.964
@@ -6545,45 +6541,45 @@
         [
           "2026-12-14",
           2.591
+        ],
+        [
+          "2026-12-15",
+          2.621
         ]
       ],
       "term_structure": {
-        "spread_10y_2y_bp": 80.0,
-        "spread_30y_10y_bp": 129.2,
+        "spread_10y_2y_bp": 80.4,
+        "spread_30y_10y_bp": 125.8,
         "spread_10y_5y_bp": 56.6,
         "shape": "normal",
         "inverted": false
       },
       "temperature": {
-        "score": 57.6,
+        "score": 58.9,
         "level": "neutral",
         "components": {
-          "level_percentile": 79.8,
-          "curve_slope": 60.0,
-          "momentum_1m": 19.2,
+          "level_percentile": 80.3,
+          "curve_slope": 60.1,
+          "momentum_1m": 22.2,
           "formula": "50% 收益率分位 + 20% 曲线斜率 + 30% 一个月动量"
         }
       },
-      "new_observations": 2
+      "new_observations": 1
     }
   },
   "cross_spreads": {
     "CN10Y_US10Y": {
       "label": "中美 10Y 利差",
       "tenor": "10Y",
-      "as_of": "2026-12-14",
-      "spread_bp": -335.2,
-      "change_1d_bp": 1.0,
-      "change_1w_bp": 10.9,
-      "change_1m_bp": 18.5,
-      "change_1y_bp": -100.2,
-      "percentile_2y": 7.1,
-      "daily_sigma_bp": 6.13,
+      "as_of": "2026-12-15",
+      "spread_bp": -333.9,
+      "change_1d_bp": 1.3,
+      "change_1w_bp": 12.5,
+      "change_1m_bp": 19.9,
+      "change_1y_bp": -100.8,
+      "percentile_2y": 7.9,
+      "daily_sigma_bp": 6.12,
       "history": [
-        [
-          "2024-09-18",
-          -166.0
-        ],
         [
           "2024-09-19",
           -168.5
@@ -8659,25 +8655,25 @@
         [
           "2026-12-14",
           -335.2
+        ],
+        [
+          "2026-12-15",
+          -333.9
         ]
       ]
     },
     "JP10Y_US10Y": {
       "label": "日美 10Y 利差",
       "tenor": "10Y",
-      "as_of": "2026-12-14",
-      "spread_bp": -226.9,
-      "change_1d_bp": 2.5,
-      "change_1w_bp": -3.0,
-      "change_1m_bp": -1.8,
-      "change_1y_bp": -3.5,
-      "percentile_2y": 52.4,
-      "daily_sigma_bp": 5.68,
+      "as_of": "2026-12-15",
+      "spread_bp": -221.9,
+      "change_1d_bp": 5.0,
+      "change_1w_bp": 7.1,
+      "change_1m_bp": 3.2,
+      "change_1y_bp": -0.0,
+      "percentile_2y": 55.0,
+      "daily_sigma_bp": 5.71,
       "history": [
-        [
-          "2024-09-20",
-          -283.2
-        ],
         [
           "2024-09-24",
           -289.2
@@ -10753,25 +10749,25 @@
         [
           "2026-12-14",
           -226.9
+        ],
+        [
+          "2026-12-15",
+          -221.9
         ]
       ]
     },
     "CN10Y_JP10Y": {
       "label": "中日 10Y 利差",
       "tenor": "10Y",
-      "as_of": "2026-12-14",
-      "spread_bp": -108.3,
-      "change_1d_bp": -1.5,
-      "change_1w_bp": 13.9,
-      "change_1m_bp": 20.3,
-      "change_1y_bp": -96.7,
-      "percentile_2y": 17.1,
-      "daily_sigma_bp": 4.28,
+      "as_of": "2026-12-15",
+      "spread_bp": -112.0,
+      "change_1d_bp": -3.7,
+      "change_1w_bp": 5.4,
+      "change_1m_bp": 16.7,
+      "change_1y_bp": -100.8,
+      "percentile_2y": 14.7,
+      "daily_sigma_bp": 4.3,
       "history": [
-        [
-          "2024-08-29",
-          125.3
-        ],
         [
           "2024-08-30",
           124.8
@@ -12847,25 +12843,25 @@
         [
           "2026-12-14",
           -108.3
+        ],
+        [
+          "2026-12-15",
+          -112.0
         ]
       ]
     },
     "CN2Y_US2Y": {
       "label": "中美 2Y 利差",
       "tenor": "2Y",
-      "as_of": "2026-12-14",
-      "spread_bp": -362.0,
-      "change_1d_bp": 1.0,
-      "change_1w_bp": 0.6,
-      "change_1m_bp": 2.8,
-      "change_1y_bp": -149.6,
-      "percentile_2y": 2.8,
+      "as_of": "2026-12-15",
+      "spread_bp": -359.2,
+      "change_1d_bp": 2.8,
+      "change_1w_bp": 7.5,
+      "change_1m_bp": 5.6,
+      "change_1y_bp": -148.1,
+      "percentile_2y": 3.4,
       "daily_sigma_bp": 6.55,
       "history": [
-        [
-          "2024-09-18",
-          -225.1
-        ],
         [
           "2024-09-19",
           -219.6
@@ -14941,6 +14937,10 @@
         [
           "2026-12-14",
           -362.0
+        ],
+        [
+          "2026-12-15",
+          -359.2
         ]
       ]
     }
@@ -14950,45 +14950,45 @@
       "severity": "medium",
       "market": "CN",
       "kind": "weekly_move",
-      "metric": "CN 30Y",
-      "value_bp": -6.5,
-      "sigma_bp": 2.43,
-      "sigma_multiple": 2.7,
+      "metric": "CN 2Y",
+      "value_bp": -8.5,
+      "sigma_bp": 2.29,
+      "sigma_multiple": 3.7,
       "trigger": "sigma",
-      "message": "中国国债 30Y 一周累计下行 6.5bp（2.7σ）"
+      "message": "中国国债 2Y 一周累计下行 8.5bp（3.7σ）"
     },
     {
       "severity": "medium",
       "market": "CN",
       "kind": "weekly_move",
-      "metric": "CN 2Y",
-      "value_bp": -6.4,
-      "sigma_bp": 2.08,
-      "sigma_multiple": 3.1,
+      "metric": "CN 30Y",
+      "value_bp": -8.3,
+      "sigma_bp": 2.59,
+      "sigma_multiple": 3.2,
       "trigger": "sigma",
-      "message": "中国国债 2Y 一周累计下行 6.4bp（3.1σ）"
+      "message": "中国国债 30Y 一周累计下行 8.3bp（3.2σ）"
     },
     {
       "severity": "medium",
       "market": "CN",
       "kind": "weekly_move",
       "metric": "CN 5Y",
-      "value_bp": -6.0,
-      "sigma_bp": 1.88,
-      "sigma_multiple": 3.2,
+      "value_bp": -5.9,
+      "sigma_bp": 1.97,
+      "sigma_multiple": 3.0,
       "trigger": "sigma",
-      "message": "中国国债 5Y 一周累计下行 6.0bp（3.2σ）"
+      "message": "中国国债 5Y 一周累计下行 5.9bp（3.0σ）"
     },
     {
       "severity": "medium",
       "market": "CN",
       "kind": "daily_move",
-      "metric": "CN 5Y",
+      "metric": "CN 2Y",
       "value_bp": -2.2,
-      "sigma_bp": 0.96,
-      "sigma_multiple": 2.3,
+      "sigma_bp": 0.85,
+      "sigma_multiple": 2.6,
       "trigger": "sigma",
-      "message": "中国国债 5Y 单日下行 2.2bp（2.3σ），至 1.242%"
+      "message": "中国国债 2Y 单日下行 2.2bp（2.6σ），至 1.078%"
     }
   ],
   "alert_rules": {
@@ -15008,15 +15008,15 @@
   "insight": {
     "headline": "三国主权收益率曲线与跨国利差监控。",
     "drivers": [
-      "中国国债 10Y 1.508%（-1.0bp）",
-      "美国国债 10Y 4.860%（-2.0bp）",
-      "日本国债 10Y 2.591%（+0.5bp）",
-      "中美 10Y 利差 -335.2bp（中债低于美债）"
+      "中国国债 10Y 1.501%（-0.7bp）",
+      "美国国债 10Y 4.840%（-2.0bp）",
+      "日本国债 10Y 2.621%（+3.0bp）",
+      "中美 10Y 利差 -333.9bp（中债低于美债）"
     ]
   },
   "us_crosscheck": {
     "status": "ok",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "diff_bp": {
       "2Y": 0.0,
       "5Y": 0.0,
@@ -15024,16 +15024,16 @@
       "30Y": 0.0
     },
     "max_abs_diff_bp": 0.0,
-    "note": "两源在 2026-12-11 一致（最大差异 0.0bp）"
+    "note": "两源在 2026-12-14 一致（最大差异 0.0bp）"
   },
   "data_quality": {
     "status": "ok",
     "failures": [],
     "stale_markets": [],
     "observation_counts": {
-      "CN": 2500,
-      "US": 2502,
-      "JP": 2440
+      "CN": 2498,
+      "US": 2500,
+      "JP": 2438
     },
     "fetch_mode": "incremental",
     "fetch_mode_reason": "缓存充足，仅取增量",
